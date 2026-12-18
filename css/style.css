@@ -72,7 +72,7 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 500;
-  letter-spacing: 0.42em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--muted);
   display: flex;
@@ -126,7 +126,7 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   border: 1px solid rgba(255, 255, 255, 0.25);
   color: var(--text);
@@ -159,7 +159,7 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 500;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
   display: inline-flex;
@@ -195,8 +195,8 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: clamp(22px, 3vw, 34px);
   font-weight: 500;
-  letter-spacing: 0.55em;
-  text-indent: 0.55em;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
   animation: preloaderPulse 1.4s ease-in-out infinite;
 }
 .preloader__bar {
@@ -290,8 +290,8 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: 21px;
   font-weight: 600;
-  letter-spacing: 0.5em;
-  text-indent: 0.5em;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
 }
 
 .nav {
@@ -302,7 +302,7 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 400;
-  letter-spacing: 0.26em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
   position: relative;
@@ -416,7 +416,7 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 400;
-  letter-spacing: 0.42em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--muted);
   display: flex;
@@ -508,7 +508,7 @@ em { font-style: normal; }
 }
 .stat__label {
   font-size: 12px;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -529,7 +529,7 @@ em { font-style: normal; }
 .hero__scroll-label {
   font-family: var(--font-display);
   font-size: 10px;
-  letter-spacing: 0.4em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--muted);
   writing-mode: vertical-rl;
@@ -564,7 +564,7 @@ em { font-style: normal; }
   z-index: 3;
   font-family: var(--font-display);
   font-size: 10px;
-  letter-spacing: 0.42em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--muted-2);
   writing-mode: vertical-rl;
@@ -592,7 +592,7 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-weight: 300;
   font-size: clamp(20px, 2.4vw, 34px);
-  letter-spacing: 0.3em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: transparent;
   -webkit-text-stroke: 0.6px rgba(244, 243, 241, 0.35);
@@ -626,7 +626,7 @@ em { font-style: normal; }
   font-family: var(--font-body);
   font-style: normal;
   font-size: 13px;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -659,7 +659,7 @@ em { font-style: normal; }
 }
 .fact__label {
   font-size: 11px;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted-2);
 }
@@ -753,7 +753,7 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 500;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.08em;
   color: var(--red);
   border: 1px solid rgba(213, 0, 28, 0.5);
   padding: 6px 9px;
@@ -766,7 +766,7 @@ em { font-style: normal; }
   font-weight: 500;
   line-height: 1;
   text-transform: uppercase;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
 }
 .mcard__name span {
   font-weight: 300;
@@ -792,13 +792,13 @@ em { font-style: normal; }
 .mcard__price {
   font-family: var(--font-display);
   font-size: 13px;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--text);
 }
 .mcard__spec {
   font-size: 12px;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--muted-2);
 }
@@ -836,7 +836,7 @@ em { font-style: normal; }
   font-weight: 600;
   font-size: clamp(120px, 24vw, 380px);
   line-height: 0.85;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   color: transparent;
   -webkit-text-stroke: 1px rgba(244, 243, 241, 0.16);
   user-select: none;
@@ -899,7 +899,7 @@ em { font-style: normal; }
 .cta__eyebrow {
   font-family: var(--font-display);
   font-size: 12px;
-  letter-spacing: 0.42em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -952,7 +952,7 @@ em { font-style: normal; }
 .footer__nav a {
   font-family: var(--font-display);
   font-size: 12px;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted);
   transition: color 0.35s;
@@ -970,7 +970,7 @@ em { font-style: normal; }
   font-family: var(--font-display);
   font-size: 11px;
   font-weight: 500;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--red);
   margin-bottom: 16px;
@@ -1045,7 +1045,7 @@ em { font-style: normal; }
 }
 
 @media (max-width: 720px) {
-  .hero__eyebrow { letter-spacing: 0.28em; font-size: 10px; gap: 12px; }
+  .hero__eyebrow { letter-spacing: 0.08em; font-size: 10px; gap: 12px; }
   .hero__eyebrow::before { width: 34px; }
 
   .nav {
@@ -1062,7 +1062,7 @@ em { font-style: normal; }
     transition: opacity 0.5s var(--ease-out), visibility 0.5s;
   }
   .nav.is-open { opacity: 1; visibility: visible; }
-  .nav__link { font-size: 20px; letter-spacing: 0.3em; }
+  .nav__link { font-size: 20px; letter-spacing: 0.12em; }
   .burger { display: block; }
   .header__actions .btn { display: none; }
 
