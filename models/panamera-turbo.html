@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORSCHE — Panamera Turbo — гран туризмо</title>
+  <meta name="description" content="Porsche Panamera Turbo. Гран туризмо без компромиссов.">
+  <link rel="preload" href="../fonts/Montserrat-variable-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/fonts.css">
+  <link rel="stylesheet" href="../css/style.css?v=7">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Cpath d='M8 6h9a6 6 0 0 1 0 12h-5v8H8V6zm4 4v4h5a2 2 0 0 0 0-4h-5z' fill='%23d5001c'/%3E%3C/svg%3E">
+</head>
+<body class="model-page">
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progressBar"></span></div>
+
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__mark">PORSCHE</div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Porsche — на главную">
+        <span class="logo__text">PORSCHE</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="../index.html#models">Модели</a>
+        <a class="nav__link" href="../index.html#philosophy">Философия</a>
+        <a class="nav__link" href="../index.html#heritage">Наследие</a>
+        <a class="nav__link" href="../index.html#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--accent btn--sm" href="../index.html#cta">Тест-драйв</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero mp-hero">
+      <div class="hero__media" aria-hidden="false">
+        <img class="hero__img" src="../img/panamera.jpg" alt="Porsche Panamera в движении, чёрный кузов" fetchpriority="high">
+        <div class="hero__shade"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-hero-reveal>Panamera &mdash; 03</p>
+        <h1 class="hero__title">
+          <span class="hero__line" data-hero-reveal>Panamera Turbo<i class="hero__dot">.</i></span>
+        </h1>
+        <p class="hero__subtitle" data-hero-reveal>Гран туризмо без компромиссов.</p>
+        <div class="hero__actions" data-hero-reveal>
+          <a class="btn btn--accent" href="../index.html#cta">Тест-драйв</a>
+          <a class="link-arrow" href="../index.html#models">&larr; Все модели</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mp-specs section">
+      <div class="container">
+        <p class="section-label" data-reveal><span>03</span> Характеристики</p>
+        <div class="mp-specs__grid">
+          <div class="mp-spec" data-reveal>
+            <span class="mp-spec__value"><b data-count="630" data-decimals="0">0</b><i>л.с.</i></span>
+            <span class="mp-spec__label">мощность</span>
+          </div>
+          <div class="mp-spec" data-reveal>
+            <span class="mp-spec__value"><b data-count="3.1" data-decimals="1">0</b><i>с</i></span>
+            <span class="mp-spec__label">разгон 0–100 км/ч</span>
+          </div>
+          <div class="mp-spec" data-reveal>
+            <span class="mp-spec__value"><b data-count="315" data-decimals="0">0</b><i>км/ч</i></span>
+            <span class="mp-spec__label">максимальная скорость</span>
+          </div>
+          <div class="mp-spec" data-reveal>
+            <span class="mp-spec__value"><b data-count="4.0" data-decimals="1">0</b><i>л</i></span>
+            <span class="mp-spec__label">V8 biturbo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mp-story section">
+      <div class="container grid-12">
+        <div class="mp-story__text">
+          <p data-reveal>Panamera Turbo доказывает, что четыре двери и шестьсот сил совместимы. V8 biturbo, полный привод и пневмоподвеска, которая читает дорогу за вас.</p>
+          <p data-reveal>Пятьсот километров трассы — и вы выходите отдохнувшим. Это и есть определение гран туризмо.</p>
+        </div>
+        <aside class="mp-story__fact" data-reveal>
+          <p>Спортивный характер в кузове лимузина: 630 сил и салон первого класса.</p>
+          <span class="mp-story__price">от 13 500 000 ₽</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="mp-next section">
+      <div class="container">
+        <a class="mp-next__card" href="718-boxster.html" data-reveal>
+          <span class="section-label"><span>&rarr;</span> Следующая модель</span>
+          <span class="mp-next__name">718 Boxster</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__top">
+        <a class="logo logo--footer" href="../index.html">PORSCHE</a>
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="../index.html#models">Модели</a>
+          <a href="../index.html#philosophy">Философия</a>
+          <a href="../index.html#heritage">Наследие</a>
+          <a href="../index.html#cta">Тест-драйв</a>
+        </nav>
+      </div>
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h4>Штаб-квартира</h4>
+          <p>Porscheplatz 1<br>70435 Штутгарт, Германия</p>
+        </div>
+        <div class="footer__col">
+          <h4>Контакты</h4>
+          <p><a href="tel:+78000000000">8 800 000-00-00</a><br><a href="mailto:info@porsche.example">info@porsche.example</a></p>
+        </div>
+        <div class="footer__col">
+          <h4>Соцсети</h4>
+          <p><a href="../index.html#contacts">Telegram</a><br><a href="../index.html#contacts">VK Видео</a></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Демонстрационный проект. Porsche и логотип Porsche &mdash; товарные знаки Dr. Ing. h.c. F. Porsche AG.</p>
+        <p>Дизайн &mdash; editorial concept</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
