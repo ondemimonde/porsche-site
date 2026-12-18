@@ -96,6 +96,33 @@
     }, { passive: true });
   }
 
+  /* ---------- Card image parallax ---------- */
+
+  const parallaxImgs = [...document.querySelectorAll('.mcard__media img')];
+
+  if (parallaxImgs.length && !prefersReduced) {
+    let parallaxTicking = false;
+    const updateParallax = () => {
+      const vh = window.innerHeight;
+      parallaxImgs.forEach((img) => {
+        const frame = img.parentElement.getBoundingClientRect();
+        if (frame.bottom < -80 || frame.top > vh + 80) return;
+        const progress = (frame.top + frame.height / 2 - vh / 2) / vh;
+        img.style.setProperty('--py', `${(progress * -26).toFixed(1)}px`);
+      });
+    };
+    updateParallax();
+    window.addEventListener('scroll', () => {
+      if (parallaxTicking) return;
+      parallaxTicking = true;
+      requestAnimationFrame(() => {
+        updateParallax();
+        parallaxTicking = false;
+      });
+    }, { passive: true });
+    window.addEventListener('resize', updateParallax, { passive: true });
+  }
+
   /* ---------- Scroll reveal ---------- */
 
   const revealItems = document.querySelectorAll('[data-reveal]');
