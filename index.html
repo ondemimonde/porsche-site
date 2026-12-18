@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORSCHE — Больше, чем скорость</title>
+  <meta name="description" content="Porsche. Спортивные автомобили, рождённые инженерией. Модельный ряд 911, 718, Panamera.">
+  <link rel="preload" href="fonts/Oswald-600-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Oswald-600-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Cpath d='M8 6h9a6 6 0 0 1 0 12h-5v8H8V6zm4 4v4h5a2 2 0 0 0 0-4h-5z' fill='%23d5001c'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__mark">PORSCHE</div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="#hero" aria-label="Porsche — на главную">
+        <span class="logo__text">PORSCHE</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#models">Модели</a>
+        <a class="nav__link" href="#philosophy">Философия</a>
+        <a class="nav__link" href="#heritage">Наследие</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--accent btn--sm" href="#cta">Тест-драйв</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__img" src="img/hero-911.jpg" alt="" fetchpriority="high">
+        <div class="hero__shade"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-hero-reveal>Спортивные автомобили &mdash; с 1948 года</p>
+        <h1 class="hero__title">
+          <span class="hero__line" data-hero-reveal>Больше,</span>
+          <span class="hero__line hero__line--accent" data-hero-reveal>чем скорость<i class="hero__dot">.</i></span>
+        </h1>
+        <p class="hero__subtitle" data-hero-reveal>
+          Каждый Porsche рождается из инженерной одержимости:
+          точность, доведённая до искусства, и характер,
+          который не поддаётся цифрам.
+        </p>
+        <div class="hero__actions" data-hero-reveal>
+          <a class="btn btn--accent" href="#models">Исследовать</a>
+          <a class="link-arrow" href="#philosophy">Философия бренда</a>
+        </div>
+      </div>
+
+      <div class="hero__stats" data-hero-reveal>
+        <div class="stat">
+          <span class="stat__value"><span data-count="2.7" data-decimals="1">0</span> с</span>
+          <span class="stat__label">0&ndash;100 км/ч</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value"><span data-count="330">0</span> км/ч</span>
+          <span class="stat__label">Максимальная скорость</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value"><span data-count="75">0</span>+</span>
+          <span class="stat__label">Лет легенды 911</span>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#philosophy" aria-label="Прокрутить вниз">
+        <span class="hero__scroll-label">Листайте</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+
+      <span class="hero__side" aria-hidden="true">Stuttgart &mdash; Zuffenhausen</span>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>911 &nbsp;&mdash;&nbsp; 718 &nbsp;&mdash;&nbsp; Taycan &nbsp;&mdash;&nbsp; Panamera &nbsp;&mdash;&nbsp; Cayenne &nbsp;&mdash;&nbsp; Macan &nbsp;&mdash;&nbsp;</span>
+        <span>911 &nbsp;&mdash;&nbsp; 718 &nbsp;&mdash;&nbsp; Taycan &nbsp;&mdash;&nbsp; Panamera &nbsp;&mdash;&nbsp; Cayenne &nbsp;&mdash;&nbsp; Macan &nbsp;&mdash;&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ============ PHILOSOPHY ============ -->
+    <section class="philosophy section" id="philosophy">
+      <div class="container grid-12">
+        <div class="philosophy__left" data-reveal>
+          <p class="section-label"><span>01</span> Философия</p>
+          <h2 class="section-title">
+            Инженерия &mdash;<br>
+            наша <em>религия</em>.
+          </h2>
+          <p class="section-note">Скорость &mdash; лишь её следствие.</p>
+        </div>
+        <div class="philosophy__right">
+          <blockquote class="quote" data-reveal>
+            &laquo;Я не смог найти спортивный автомобиль своей мечты.
+            Поэтому решил построить его сам.&raquo;
+            <cite>&mdash; Фердинанд Александр Порше</cite>
+          </blockquote>
+          <div class="philosophy__text" data-reveal>
+            <p>
+              С 1948 года мы строим автомобили по одному принципу: ничего лишнего.
+              Каждый грамм имеет значение, каждая линия продиктована аэродинамикой,
+              каждая деталь существует, потому что делает машину лучше.
+            </p>
+            <p>
+              Мы не гонимся за модой. Мы проектируем то, что останется
+              актуальным через десятилетия, &mdash; и проверяем это на треке Нюрбургринга,
+              а не в фокус-группах.
+            </p>
+          </div>
+          <div class="philosophy__facts" data-reveal>
+            <div class="fact">
+              <span class="fact__num" data-count="1948">0</span>
+              <span class="fact__label">Год основания</span>
+            </div>
+            <div class="fact">
+              <span class="fact__num"><span data-count="30">0</span>+</span>
+              <span class="fact__label">Побед в Ле-Мане</span>
+            </div>
+            <div class="fact">
+              <span class="fact__num"><span data-count="1000">0</span></span>
+              <span class="fact__label">Гонок в год с Porsche</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MODELS ============ -->
+    <section class="models section" id="models">
+      <div class="container">
+        <div class="models__head" data-reveal>
+          <p class="section-label"><span>02</span> Модельный ряд</p>
+          <h2 class="section-title">Легенда<br>в каждой <em>детали</em></h2>
+        </div>
+
+        <div class="models__grid">
+
+          <a class="mcard mcard--a" href="#cta" data-reveal>
+            <figure class="mcard__media">
+              <img src="img/911-carrera.jpg"
+                   alt="Porsche 911 Carrera — тёмный кузов, золотые диски" loading="lazy">
+            </figure>
+            <div class="mcard__body">
+              <span class="mcard__index">01</span>
+              <div class="mcard__info">
+                <h3 class="mcard__name">911 <span>Carrera</span></h3>
+                <p class="mcard__tagline">Икона. Точка отсчёта всех спортивных автомобилей.</p>
+                <div class="mcard__meta">
+                  <span class="mcard__price">от 16 500 000 &#8381;</span>
+                  <span class="mcard__spec">3.0 л &middot; 394 л.с.</span>
+                </div>
+              </div>
+              <span class="mcard__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a class="mcard mcard--b" href="#cta" data-reveal>
+            <figure class="mcard__media">
+              <img src="img/911-gt3.jpg"
+                   alt="Porsche 911 GT3 белого цвета в снежных горах" loading="lazy">
+            </figure>
+            <div class="mcard__body">
+              <span class="mcard__index">02</span>
+              <div class="mcard__info">
+                <h3 class="mcard__name">911 <span>GT3</span></h3>
+                <p class="mcard__tagline">Рождён на треке. Допущен на дороги общего пользования.</p>
+                <div class="mcard__meta">
+                  <span class="mcard__price">от 21 000 000 &#8381;</span>
+                  <span class="mcard__spec">4.0 л &middot; 510 л.с.</span>
+                </div>
+              </div>
+              <span class="mcard__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a class="mcard mcard--c" href="#cta" data-reveal>
+            <figure class="mcard__media">
+              <img src="img/panamera.jpg"
+                   alt="Porsche Panamera в движении, чёрный кузов" loading="lazy">
+            </figure>
+            <div class="mcard__body">
+              <span class="mcard__index">03</span>
+              <div class="mcard__info">
+                <h3 class="mcard__name">Panamera <span>Turbo</span></h3>
+                <p class="mcard__tagline">Гран туризмо без компромиссов.</p>
+                <div class="mcard__meta">
+                  <span class="mcard__price">от 13 500 000 &#8381;</span>
+                  <span class="mcard__spec">4.0 V8 &middot; 630 л.с.</span>
+                </div>
+              </div>
+              <span class="mcard__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a class="mcard mcard--d" href="#cta" data-reveal>
+            <figure class="mcard__media">
+              <img src="img/718-boxster.jpg"
+                   alt="Porsche 718 Boxster жёлтого цвета на дороге" loading="lazy">
+            </figure>
+            <div class="mcard__body">
+              <span class="mcard__index">04</span>
+              <div class="mcard__info">
+                <h3 class="mcard__name">718 <span>Boxster</span></h3>
+                <p class="mcard__tagline">Открытый верх. Бесконечное небо.</p>
+                <div class="mcard__meta">
+                  <span class="mcard__price">от 10 200 000 &#8381;</span>
+                  <span class="mcard__spec">2.0 л &middot; 300 л.с.</span>
+                </div>
+              </div>
+              <span class="mcard__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a class="mcard mcard--e" href="#cta" data-reveal>
+            <figure class="mcard__media">
+              <img src="img/718-cayman.jpg"
+                   alt="Porsche 718 Cayman серого цвета у здания" loading="lazy">
+            </figure>
+            <div class="mcard__body">
+              <span class="mcard__index">05</span>
+              <div class="mcard__info">
+                <h3 class="mcard__name">718 <span>Cayman</span></h3>
+                <p class="mcard__tagline">Идеальный баланс. В прямом смысле.</p>
+                <div class="mcard__meta">
+                  <span class="mcard__price">от 9 700 000 &#8381;</span>
+                  <span class="mcard__spec">2.0 л &middot; 300 л.с.</span>
+                </div>
+              </div>
+              <span class="mcard__arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HERITAGE ============ -->
+    <section class="heritage section" id="heritage">
+      <div class="container">
+        <p class="section-label" data-reveal><span>03</span> Наследие</p>
+        <div class="heritage__number" aria-hidden="true" data-reveal>1948</div>
+        <div class="grid-12 heritage__row">
+          <div class="heritage__text" data-reveal>
+            <p>
+              Всё началось 8 июня 1948 года, когда на дороги вышел Porsche 356 &mdash;
+              автомобиль №&nbsp;1 с заводским номером Roadster 356-001. Лёгкий,
+              аэродинамичный, построенный вокруг водителя.
+            </p>
+            <p>
+              Спустя пятнадцать лет появился 911 &mdash; силуэт, который не стареет
+              уже шесть десятилетий. Мы не переписываем историю. Мы её продолжаем.
+            </p>
+          </div>
+          <ul class="timeline">
+            <li class="timeline__item" data-reveal>
+              <span class="timeline__year">1948</span>
+              <span class="timeline__event">Porsche 356 &mdash; первый автомобиль бренда</span>
+            </li>
+            <li class="timeline__item" data-reveal>
+              <span class="timeline__year">1963</span>
+              <span class="timeline__event">Дебют 911 на автосалоне во Франкфурте</span>
+            </li>
+            <li class="timeline__item" data-reveal>
+              <span class="timeline__year">1970</span>
+              <span class="timeline__event">Первая из 19 абсолютных побед в Ле-Мане</span>
+            </li>
+            <li class="timeline__item" data-reveal>
+              <span class="timeline__year">2019</span>
+              <span class="timeline__event">Taycan &mdash; электрическое будущее спортивных авто</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta section" id="cta">
+      <div class="container cta__inner" data-reveal>
+        <p class="cta__eyebrow">Porsche Centre</p>
+        <h2 class="cta__title">Сядьте за руль<br><em>легенды</em></h2>
+        <p class="cta__text">
+          Запишитесь на тест-драйв в ближайшем центре Porsche
+          и почувствуйте разницу между описанием и опытом.
+        </p>
+        <div class="cta__actions">
+          <a class="btn btn--accent btn--lg" href="#contacts">Записаться на тест-драйв</a>
+          <a class="link-arrow" href="#models">Вернуться к моделям</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__top">
+        <a class="logo logo--footer" href="#hero">PORSCHE</a>
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="#models">Модели</a>
+          <a href="#philosophy">Философия</a>
+          <a href="#heritage">Наследие</a>
+          <a href="#cta">Тест-драйв</a>
+        </nav>
+      </div>
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h4>Штаб-квартира</h4>
+          <p>Porscheplatz 1<br>70435 Штутгарт, Германия</p>
+        </div>
+        <div class="footer__col">
+          <h4>Контакты</h4>
+          <p><a href="tel:+78000000000">8 800 000-00-00</a><br><a href="mailto:info@porsche.example">info@porsche.example</a></p>
+        </div>
+        <div class="footer__col">
+          <h4>Соцсети</h4>
+          <p><a href="#contacts">Telegram</a><br><a href="#contacts">VK Видео</a></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Демонстрационный проект. Porsche и логотип Porsche &mdash; товарные знаки Dr. Ing. h.c. F. Porsche AG.</p>
+        <p>Дизайн &mdash; editorial concept</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
