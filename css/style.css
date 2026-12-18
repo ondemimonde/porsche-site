@@ -704,6 +704,7 @@ em { font-style: normal; }
 .mcard--c { grid-column: 6 / 10; grid-row: 2 / 3; }
 .mcard--d { grid-column: 10 / 13; grid-row: 2 / 4; }
 .mcard--e { grid-column: 1 / 10; grid-row: 3 / 4; }
+.mcard--f { grid-column: 1 / 13; grid-row: 4 / 5; }
 
 .mcard__media {
   position: relative;
@@ -735,6 +736,8 @@ em { font-style: normal; }
 .mcard--c .mcard__media { min-height: 420px; }
 .mcard--d .mcard__media { min-height: 520px; }
 .mcard--e .mcard__media { min-height: 360px; }
+.mcard--f .mcard__media { min-height: 460px; }
+.mcard--f .mcard__media img { object-position: center 60%; }
 
 .mcard__body {
   position: absolute;
@@ -1029,14 +1032,13 @@ em { font-style: normal; }
   .philosophy__left { margin-bottom: 12px; }
 
   .models__grid { grid-template-columns: 1fr 1fr; grid-auto-rows: auto; }
-  .mcard--a, .mcard--b, .mcard--c, .mcard--d, .mcard--e {
+  .mcard--a, .mcard--b, .mcard--c, .mcard--d, .mcard--e, .mcard--f {
     grid-column: auto;
     grid-row: auto;
   }
-  .mcard--b { grid-column: 1 / -1; }
-  .mcard--e { grid-column: 1 / -1; }
+  .mcard--b, .mcard--e, .mcard--f { grid-column: 1 / -1; }
   .mcard__media { min-height: 380px !important; }
-  .mcard--b .mcard__media, .mcard--e .mcard__media { min-height: 420px !important; }
+  .mcard--b .mcard__media, .mcard--e .mcard__media, .mcard--f .mcard__media { min-height: 420px !important; }
 
   .hero__side { display: none; }
   .hero__scroll { display: none; }
