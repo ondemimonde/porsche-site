@@ -31,6 +31,29 @@
   onHeaderScroll();
   window.addEventListener('scroll', onHeaderScroll, { passive: true });
 
+  /* ---------- Scroll progress ---------- */
+
+  const progressBar = document.getElementById('progressBar');
+
+  if (progressBar) {
+    let progressTicking = false;
+    const updateProgress = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const p = max > 0 ? window.scrollY / max : 0;
+      progressBar.style.transform = `scaleX(${Math.min(Math.max(p, 0), 1)})`;
+    };
+    updateProgress();
+    window.addEventListener('scroll', () => {
+      if (progressTicking) return;
+      progressTicking = true;
+      requestAnimationFrame(() => {
+        updateProgress();
+        progressTicking = false;
+      });
+    }, { passive: true });
+    window.addEventListener('resize', updateProgress, { passive: true });
+  }
+
   /* ---------- Mobile nav ---------- */
 
   const burger = document.getElementById('burger');
