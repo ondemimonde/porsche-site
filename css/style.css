@@ -17,7 +17,6 @@
   --font-display: "Oswald", "Arial Narrow", sans-serif;
   --font-body: "Manrope", system-ui, sans-serif;
   --font-serif: "Playfair Display", Georgia, serif;
-  --font-display-serif: "Prata", "Playfair Display", Georgia, serif;
 
   --container: 1440px;
   --gutter: clamp(20px, 4vw, 64px);
@@ -95,12 +94,12 @@ em { font-style: normal; }
 }
 
 .section-title {
-  font-family: var(--font-display-serif);
-  font-weight: 400;
-  font-size: clamp(38px, 4.8vw, 76px);
-  line-height: 1.1;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(40px, 5.4vw, 84px);
+  line-height: 1.02;
   letter-spacing: normal;
-  text-transform: none;
+  text-transform: uppercase;
 }
 .section-title em {
   color: var(--red);
@@ -196,7 +195,7 @@ em { font-style: normal; }
 }
 .preloader.is-done { opacity: 0; visibility: hidden; }
 .preloader__mark {
-  font-family: var(--font-display-serif);
+  font-family: var(--font-display);
   font-size: clamp(22px, 3vw, 34px);
   font-weight: 500;
   letter-spacing: normal;
@@ -437,11 +436,11 @@ em { font-style: normal; }
 }
 
 .hero__title {
-  font-family: var(--font-display-serif);
-  font-weight: 400;
-  font-size: clamp(52px, 8.6vw, 148px);
-  line-height: 1.06;
-  text-transform: none;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(56px, 10.5vw, 172px);
+  line-height: 0.98;
+  text-transform: uppercase;
   letter-spacing: normal;
 }
 .hero__line { display: block; overflow: hidden; }
@@ -505,9 +504,9 @@ em { font-style: normal; }
 }
 .stat { display: flex; flex-direction: column; gap: 4px; }
 .stat__value {
-  font-family: var(--font-display-serif);
+  font-family: var(--font-display);
   font-size: clamp(26px, 3vw, 44px);
-  font-weight: 400;
+  font-weight: 500;
   line-height: 1;
 }
 .stat__label {
@@ -654,9 +653,9 @@ em { font-style: normal; }
 }
 .fact { display: flex; flex-direction: column; gap: 6px; }
 .fact__num {
-  font-family: var(--font-display-serif);
+  font-family: var(--font-display);
   font-size: clamp(30px, 3.4vw, 52px);
-  font-weight: 400;
+  font-weight: 500;
   line-height: 1;
   color: var(--text);
 }
@@ -766,11 +765,11 @@ em { font-style: normal; }
 }
 .mcard__info { flex: 1; min-width: 0; }
 .mcard__name {
-  font-family: var(--font-display-serif);
-  font-size: clamp(24px, 2.3vw, 40px);
-  font-weight: 400;
+  font-family: var(--font-display);
+  font-size: clamp(26px, 2.6vw, 44px);
+  font-weight: 500;
   line-height: 1;
-  text-transform: none;
+  text-transform: uppercase;
   letter-spacing: normal;
 }
 .mcard__name span {
@@ -837,9 +836,9 @@ em { font-style: normal; }
 .heritage { overflow: hidden; }
 
 .heritage__number {
-  font-family: var(--font-display-serif);
-  font-weight: 400;
-  font-size: clamp(110px, 21vw, 340px);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(120px, 24vw, 380px);
   line-height: 0.85;
   letter-spacing: normal;
   color: rgba(244, 243, 241, 0.07);
@@ -869,9 +868,9 @@ em { font-style: normal; }
 .timeline__item:first-child { border-top: 1px solid var(--line-soft); }
 .timeline__item:hover { padding-left: 14px; }
 .timeline__year {
-  font-family: var(--font-display-serif);
+  font-family: var(--font-display);
   font-size: clamp(22px, 2.2vw, 34px);
-  font-weight: 400;
+  font-weight: 500;
   color: var(--text);
   min-width: 96px;
 }
@@ -908,11 +907,11 @@ em { font-style: normal; }
   color: var(--muted);
 }
 .cta__title {
-  font-family: var(--font-display-serif);
-  font-weight: 400;
-  font-size: clamp(40px, 5.6vw, 96px);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(44px, 6.5vw, 104px);
   line-height: 1.02;
-  text-transform: none;
+  text-transform: uppercase;
 }
 .cta__title em {
   color: var(--red);
