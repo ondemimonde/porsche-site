@@ -192,20 +192,3 @@
   src: url('../fonts/PlayfairDisplay-500-italic-latin.woff2') format('woff2');
   
 }
-/* Prata */
-@font-face {
-  font-family: 'Prata';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('../fonts/Prata-400-normal-cyrillic.woff2') format('woff2');
-  
-}
-@font-face {
-  font-family: 'Prata';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('../fonts/Prata-400-normal-latin.woff2') format('woff2');
-  
-}
